@@ -6,7 +6,7 @@ I'm a data analyst who cleans, analyzes, and visualizes data to help teams make 
 
 📍 Nanded, Maharashtra, India (open to remote and relocation) · 🎓 MCA · 📬 Open to **Data Analyst / Business Analyst roles**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-link)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shafiyanaaz/)
 [![Email](https://img.shields.io/badge/Email-shafiyanaaz126@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:shafiyanaaz126@gmail.com)
 
 ---
